@@ -1,1 +1,0 @@
-# bancopreguntas2026-2
